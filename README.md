@@ -2,7 +2,14 @@
 
 [考点索引](index.md) · [讲练模板](lessons/template.md) · [错题记录](review.md)
 
-收到试卷后，先按小题提取考点，再合并不同年份的同类题。复习从先修知识开始，同一层次优先练习在多份试卷中出现的考点。
+## 第一套卷 · 28 类考点，56 道变式题
+
+- [振动与机械波](lessons/1.md)　7 类，14 题
+- [光学](lessons/2.md)　9 类，18 题
+- [气体动理论与热力学](lessons/3.md)　6 类，12 题
+- [量子物理](lessons/4.md)　6 类，12 题
+
+**先练计算题**　依次完成 [C 振动方程](lessons/1.md#c)、[F 行波方程](lessons/1.md#f)、[H 双缝定位](lessons/2.md#h) 与 [I 薄片移纹](lessons/2.md#i)、[U 光子](lessons/4.md#u) 与 [Y 物质波](lessons/4.md#y)、[R 卡诺效率](lessons/3.md#r) 至 [T 绝热体积比](lessons/3.md#t)。第一次接触简谐运动请先读 [A](lessons/1.md#a) 和 [B](lessons/1.md#b)。
 
 ## 如何使用
 

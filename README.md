@@ -2,13 +2,13 @@
 
 [考点索引](index.md) · [讲练模板](lessons/template.md) · [错题记录](review.md)
 
-## 四套试卷 · 56 类考点，134 道变式题
+## 四套试卷 · 57 类考点，142 道变式题
 
-三套完整卷，另有 2021 年卷第 1–4 页。打开[四卷对照表](index.md)可按来源题号查对应讲解。
+四套卷共 24 页，已全部收齐。打开[四卷对照表](index.md)可按来源题号查对应讲解。
 
-- [振动与机械波](lessons/1.md)　15 类，35 题
-- [光学](lessons/2.md)　15 类，36 题
-- [气体动理论与热力学](lessons/3.md)　11 类，28 题
+- [振动与机械波](lessons/1.md)　15 类，37 题
+- [光学](lessons/2.md)　15 类，40 题
+- [气体动理论与热力学](lessons/3.md)　12 类，30 题
 - [量子物理](lessons/4.md)　10 类，24 题
 - [狭义相对论](lessons/5.md)　5 类，11 题
 
@@ -16,7 +16,7 @@
 
 **第二轮 · 光学**　练 [H 双缝](lessons/2.md#h)、[I 加片](lessons/2.md#i) 和 [J 牛顿环](lessons/2.md#j)。最后对照 [AJ 光栅重合](lessons/2.md#aj) 和 [AW 缺级](lessons/2.md#aw)。
 
-**第三轮 · 热机**　先读 [R 效率](lessons/3.md#r)，分别练 [T 绝热体积比](lessons/3.md#t)、[AX 等温功](lessons/3.md#ax) 和 [AM 分段求效率](lessons/3.md#am)。给定一般循环图时先列各段吸放热。
+**第三轮 · 热机**　先读 [R 效率](lessons/3.md#r)，分别练 [T 绝热体积比](lessons/3.md#t)、[AX 等温功](lessons/3.md#ax) 和 [AM 分段求效率](lessons/3.md#am)。看到两段等压、两段可逆绝热时，练 [BE 布雷顿循环](lessons/3.md#be)。
 
 ## 如何使用
 

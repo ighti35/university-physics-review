@@ -2,19 +2,21 @@
 
 [考点索引](index.md) · [讲练模板](lessons/template.md) · [错题记录](review.md)
 
-## 两套完整卷与一套半卷 · 44 类考点，100 道变式题
+## 四套试卷 · 56 类考点，134 道变式题
 
-- [振动与机械波](lessons/1.md)　12 类，27 题
-- [光学](lessons/2.md)　13 类，29 题
-- [气体动理论与热力学](lessons/3.md)　8 类，20 题
-- [量子物理](lessons/4.md)　7 类，16 题
-- [狭义相对论](lessons/5.md)　4 类，8 题
+三套完整卷，另有 2021 年卷第 1–4 页。打开[四卷对照表](index.md)可按来源题号查对应讲解。
 
-**第一轮**　先练两份完整卷共同出现的计算方法。读 [F 行波方程](lessons/1.md#f)、[H 双缝定位](lessons/2.md#h) 和 [I 加片移纹](lessons/2.md#i)。第二天合上解析，独立完成 F03、H03 和 I03。
+- [振动与机械波](lessons/1.md)　15 类，35 题
+- [光学](lessons/2.md)　15 类，36 题
+- [气体动理论与热力学](lessons/3.md)　11 类，28 题
+- [量子物理](lessons/4.md)　10 类，24 题
+- [狭义相对论](lessons/5.md)　5 类，11 题
 
-**第二轮**　区分两类热机。题目给出可逆卡诺循环时看 [R](lessons/3.md#r) 与 [T](lessons/3.md#t)。给出具体过程图时先读 [AL 第一定律](lessons/3.md#al)，再练 [AM 循环效率](lessons/3.md#am)。普通循环不能直接用两热源温度之比求效率。
+**第一轮 · 振动与波**　从 [AT 弹簧振子](lessons/1.md#at) 开始，分别写出速度和加速度，再读 [F 行波](lessons/1.md#f) 与 [AU 驻波](lessons/1.md#au)。代回初值或固定端是最快的检查方法。
 
-**第三轮**　补齐各卷独有的大题方法，练 [C 振动图像](lessons/1.md#c)、[AJ 光栅](lessons/2.md#aj)、[Y 物质波](lessons/4.md#y) 与 [AP 面密度](lessons/5.md#ap)。丙卷后半部分尚未收到。
+**第二轮 · 光学**　练 [H 双缝](lessons/2.md#h)、[I 加片](lessons/2.md#i) 和 [J 牛顿环](lessons/2.md#j)。最后对照 [AJ 光栅重合](lessons/2.md#aj) 和 [AW 缺级](lessons/2.md#aw)。
+
+**第三轮 · 热机**　先读 [R 效率](lessons/3.md#r)，分别练 [T 绝热体积比](lessons/3.md#t)、[AX 等温功](lessons/3.md#ax) 和 [AM 分段求效率](lessons/3.md#am)。给定一般循环图时先列各段吸放热。
 
 ## 如何使用
 

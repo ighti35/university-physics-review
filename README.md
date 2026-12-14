@@ -2,14 +2,19 @@
 
 [考点索引](index.md) · [讲练模板](lessons/template.md) · [错题记录](review.md)
 
-## 第一套卷 · 28 类考点，56 道变式题
+## 两套完整卷与一套半卷 · 44 类考点，100 道变式题
 
-- [振动与机械波](lessons/1.md)　7 类，14 题
-- [光学](lessons/2.md)　9 类，18 题
-- [气体动理论与热力学](lessons/3.md)　6 类，12 题
-- [量子物理](lessons/4.md)　6 类，12 题
+- [振动与机械波](lessons/1.md)　12 类，27 题
+- [光学](lessons/2.md)　13 类，29 题
+- [气体动理论与热力学](lessons/3.md)　8 类，20 题
+- [量子物理](lessons/4.md)　7 类，16 题
+- [狭义相对论](lessons/5.md)　4 类，8 题
 
-**先练计算题**　依次完成 [C 振动方程](lessons/1.md#c)、[F 行波方程](lessons/1.md#f)、[H 双缝定位](lessons/2.md#h) 与 [I 薄片移纹](lessons/2.md#i)、[U 光子](lessons/4.md#u) 与 [Y 物质波](lessons/4.md#y)、[R 卡诺效率](lessons/3.md#r) 至 [T 绝热体积比](lessons/3.md#t)。第一次接触简谐运动请先读 [A](lessons/1.md#a) 和 [B](lessons/1.md#b)。
+**第一轮**　先练两份完整卷共同出现的计算方法。读 [F 行波方程](lessons/1.md#f)、[H 双缝定位](lessons/2.md#h) 和 [I 加片移纹](lessons/2.md#i)。第二天合上解析，独立完成 F03、H03 和 I03。
+
+**第二轮**　区分两类热机。题目给出可逆卡诺循环时看 [R](lessons/3.md#r) 与 [T](lessons/3.md#t)。给出具体过程图时先读 [AL 第一定律](lessons/3.md#al)，再练 [AM 循环效率](lessons/3.md#am)。普通循环不能直接用两热源温度之比求效率。
+
+**第三轮**　补齐各卷独有的大题方法，练 [C 振动图像](lessons/1.md#c)、[AJ 光栅](lessons/2.md#aj)、[Y 物质波](lessons/4.md#y) 与 [AP 面密度](lessons/5.md#ap)。丙卷后半部分尚未收到。
 
 ## 如何使用
 

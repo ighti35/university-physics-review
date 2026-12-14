@@ -2,6 +2,10 @@
 
 [考点索引](index.md) · [讲练模板](lessons/template.md) · [错题记录](review.md)
 
+[下载离线题库](https://github.com/ighti35/university-physics-review/raw/refs/heads/main/physics-142.html) · [在 GitHub 查看文件](physics-142.html)
+
+下载 HTML 文件后用浏览器打开，点击题号可跳转，做完后展开同号解析。掌握进度保存在当前浏览器中。
+
 ## 四套试卷 · 57 类考点，142 道变式题
 
 四套卷共 24 页，已全部收齐。打开[四卷对照表](index.md)可按来源题号查对应讲解。

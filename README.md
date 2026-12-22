@@ -1,5 +1,7 @@
 # 大学物理复习
 
+[理论力学题库 · 全册与 38 道重点题](理论力学/README.md)
+
 [考点索引](index.md) · [讲练模板](lessons/template.md) · [错题记录](review.md)
 
 [下载离线题库](https://github.com/ighti35/university-physics-review/raw/refs/heads/main/physics-142.html) · [在 GitHub 查看文件](physics-142.html)
